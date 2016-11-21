@@ -1,0 +1,1 @@
+21.11 - Ég ákvað að gera simble text rpg með litlum mini games.
